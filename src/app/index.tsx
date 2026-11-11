@@ -53,6 +53,11 @@ export default function HomeScreen() {
             title="Fresh start"
             hint={<ThemedText type="code">npm run reset-project</ThemedText>}
           />
+          <HintRow 
+            title="APP Name"
+            hint={<ThemedText type="code">OneStepApp</ThemedText>}
+          />
+          
         </ThemedView>
 
         {Platform.OS === 'web' && <WebBadge />}
