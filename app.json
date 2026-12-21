@@ -1,12 +1,12 @@
 {
   "expo": {
-    "name": "onestepapp",
-    "slug": "onestepapp",
+    "name": "OneStep",
+    "slug": "onestep-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "onestepapp",
-    "userInterfaceStyle": "automatic",
+    "scheme": "onestep",
+    "userInterfaceStyle": "dark",
     "ios": {
       "icon": "./assets/expo.icon"
     },
@@ -28,26 +28,24 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#020617",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-sharing",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-asset"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    },
-    "extra": {
-      "router": {
-        "asyncRoutes": {
-          "web": true
-        }
-      },
-      "eas": {
-        "projectId": "68d4fa21-2ca5-4b14-adf3-6052b8197380"
-      }
-    },
-    "owner": "mosiamarates-team"
+    }
   }
 }
